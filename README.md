@@ -1,5 +1,7 @@
 # Smart HDR Manager 中文汉化版（非官方）
 
+由豆包创作
+
 > **Unofficial Simplified-Chinese localization of [Smart HDR Manager](https://github.com/VantaCode420/SmartHdrManager).**
 > 界面与日志全部中文，功能与原版一致。本仓库**不是**官方版本。
 
@@ -88,6 +90,8 @@ git merge upstream/main   # 解决文案冲突后再编译
 ---
 
 # English
+
+Power By DouBao
 
 **Unofficial Simplified-Chinese localization of [Smart HDR Manager](https://github.com/VantaCode420/SmartHdrManager) v3.0.1.**
 
