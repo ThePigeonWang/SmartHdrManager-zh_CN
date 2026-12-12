@@ -81,6 +81,7 @@ git merge upstream/main   # 解决文案冲突后再编译
 ## 致谢与许可
 
 - 原始项目：[VantaCode420/SmartHdrManager](https://github.com/VantaCode420/SmartHdrManager)，作者 **VantaCode420**，MIT 许可
+- 界面与日志汉化、中文字体适配、打包发布：**豆包（Doubao）**
 - 本项目仅为非官方汉化，**与原作者的立场、支持渠道无关**；功能问题请先对照官方仓库与官方文档
 - 按 MIT 许可，本仓库继续沿用 [LICENSE.txt](LICENSE.txt)（版权归原作者），修改部分同样以 MIT 发布
 - 上游英文说明见 [README.upstream.md](README.upstream.md)
@@ -130,4 +131,4 @@ dotnet publish -c Release -r win-x64 --self-contained true `
 
 ## Credits & license
 
-Original project by **VantaCode420** — [VantaCode420/SmartHdrManager](https://github.com/VantaCode420/SmartHdrManager), MIT licensed. This repository is an unofficial localization, unaffiliated with the author. [LICENSE.txt](LICENSE.txt) is kept unchanged (copyright remains with the original author); the localization changes are released under the same MIT terms. For functional issues, please check the upstream repository and documentation first.
+Original project by **VantaCode420** — [VantaCode420/SmartHdrManager](https://github.com/VantaCode420/SmartHdrManager), MIT licensed. UI and log localization, Chinese font tuning and packaging by **Doubao**. This repository is an unofficial localization, unaffiliated with the author. [LICENSE.txt](LICENSE.txt) is kept unchanged (copyright remains with the original author); the localization changes are released under the same MIT terms. For functional issues, please check the upstream repository and documentation first.
